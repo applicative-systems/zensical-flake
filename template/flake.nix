@@ -5,16 +5,16 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    # (1) add mkdocs-flake input
-    mkdocs-flake.url = "github:applicative-systems/mkdocs-flake";
+    # (1) add zensical-flake input
+    zensical-flake.url = "github:applicative-systems/zensical-flake";
   };
 
   outputs =
     inputs:
     inputs.flake-parts.lib.mkFlake { inherit inputs; } {
-      # (2) import mkdocs-flake module
+      # (2) import zensical-flake module
       imports = [
-        inputs.mkdocs-flake.flakeModules.default
+        inputs.zensical-flake.flakeModules.default
       ];
       systems = [
         "x86_64-linux"
@@ -26,7 +26,7 @@
         {
           packages.default = pkgs.hello;
 
-          # (3) point mkdocs-flake to your documentation root folder
+          # (3) point zensical-flake to your documentation root folder
           documentation.root = ./docs;
 
           # (4) Build the docs:

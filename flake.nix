@@ -5,8 +5,6 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     flake-parts.inputs.nixpkgs-lib.follows = "nixpkgs";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    poetry2nix.url = "github:nix-community/poetry2nix";
-    poetry2nix.inputs.nixpkgs.follows = "nixpkgs";
 
     pyproject-nix = {
       url = "github:pyproject-nix/pyproject.nix";
@@ -48,7 +46,7 @@
             default = {
               path = ./template;
               description = ''
-                A minimal flake using mkdocs-flake with Zensical.
+                A minimal flake using zensical-flake.
               '';
             };
           };
@@ -71,7 +69,7 @@
           }:
           let
             workspace = inputs.uv2nix.lib.workspace.loadWorkspace {
-              workspaceRoot = ./mkdocs;
+              workspaceRoot = ./zensical;
             };
             overlay = workspace.mkPyprojectOverlay {
               sourcePreference = "wheel";
@@ -146,7 +144,6 @@
               inherit system;
               overlays = [
                 (import ./overlay.nix)
-                inputs.poetry2nix.overlays.default
               ];
             };
 
@@ -205,7 +202,7 @@
                 in
                 optionsDoc.optionsCommonMark;
 
-              documentation-pages = pkgs.runCommand "mkdocs-flake-documentation" { } ''
+              documentation-pages = pkgs.runCommand "zensical-flake-documentation" { } ''
                 cp -r --no-preserve=mode ${./documentation} docs-root
                 cd docs-root
                 substituteInPlace docs/integration/flake-parts.md \

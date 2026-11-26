@@ -66,7 +66,7 @@ in
 
       # Inline twemoji SVGs instead of referencing them on cdn.jsdelivr.net
       substituteInPlace ${sitePackages}/zensical/extensions/emoji.py \
-        --replace-fail '    # Delegate to `pymdownx.emoji` extension' '    # Inline vendored twemoji SVG (patched in by mkdocs-flake)
+        --replace-fail '    # Delegate to `pymdownx.emoji` extension' '    # Inline vendored twemoji SVG (patched in by zensical-flake)
           svg = os.path.join("${vendor.twemoji}", f"{uc}.svg")
           if index == "twemoji" and "image_path" not in options and os.path.exists(svg):
               el = Element("span", {"class": options.get("classes", index), "title": title or alt, "role": "img", "aria-label": alt})

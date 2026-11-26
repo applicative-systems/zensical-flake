@@ -1,0 +1,119 @@
+[project]
+site_name = "Zensical Distribution Flake"
+site_url = "https://applicative.systems/zensical-flake"
+repo_url = "https://github.com/applicative-systems/zensical-flake"
+repo_name = "applicative-systems/zensical-flake"
+edit_uri = "edit/main/documentation/docs"
+site_author = "Jacek Galowicz"
+copyright = "Copyright &copy; 2024 Applicative Systems GmbH"
+
+# use .html URLs, like the documentation of the predecessor mkdocs-flake
+use_directory_urls = false
+
+nav = [
+  { "Home" = "index.md" },
+  { "Migrating from mkdocs-flake" = "migration.md" },
+  { "Reference" = [
+    "reference/index.md",
+    { "Diagrams" = "reference/diagrams.md" },
+    { "Code" = "reference/code.md" },
+  ] },
+  { "Integration" = [
+    "integration/index.md",
+    { "No Integration" = "integration/simple-usage.md" },
+    { "Plain Nix Flakes" = "integration/flake.md" },
+    { "flake.parts" = "integration/flake-parts.md" },
+  ] },
+]
+
+[project.plugins.glightbox]
+[project.plugins.search]
+[project.plugins.tags]
+
+[project.theme]
+font = false
+language = "en"
+features = [
+  "announce.dismiss",
+  "content.action.edit",
+  "content.action.view",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.tabs.link",
+  "content.tooltips",
+  "header.autohide",
+  "navigation.expand",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.instant.progress",
+  "navigation.prune",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "search.share",
+  "search.suggest",
+  "toc.follow",
+  "toc.integrate",
+]
+
+[project.theme.icon]
+repo = "fontawesome/brands/github"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "black"
+accent = "blue"
+toggle.icon = "material/brightness-auto"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+primary = "black"
+accent = "blue"
+toggle.icon = "material/weather-sunny"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+primary = "grey"
+accent = "blue"
+scheme = "slate"
+toggle.icon = "material/weather-night"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+plantuml_markdown = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem.smart_enable = "all"
+pymdownx.caret = {}
+pymdownx.critic = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.snippets = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}

@@ -1,7 +1,13 @@
-# mkdocs-flake
+# zensical-flake
 
 This project makes integrating [Zensical](https://zensical.org/), the successor
 of MkDocs and Material for MkDocs, into your project easy.
+
+!!! info "Coming from mkdocs-flake?"
+
+    zensical-flake is the successor of
+    [mkdocs-flake](https://github.com/applicative-systems/mkdocs-flake).
+    Have a look at the [migration guide](migration.md).
 
 <figure markdown="span">
   ![](forgot-docs.jpg){ width="400" }
@@ -13,7 +19,7 @@ of MkDocs and Material for MkDocs, into your project easy.
 - :simple-materialformkdocs: Pre-Bundled easy to use [Zensical](https://zensical.org/)
 - :simple-materialdesign: Compatible with existing `mkdocs.yml` projects
 - [:material-image-edit: Markdown-integrated [PlantUML](https://plantuml.com/)](reference/diagrams.md)
-- [:octicons-code-review-24: [Code Blocks](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/) with highlights and annotations](reference/code.md)
+- [:octicons-code-review-24: [Code Blocks](https://zensical.org/docs/authoring/code-blocks/) with highlights and annotations](reference/code.md)
 - :simple-nixos: Available as [Nix](https://nixos.org/) Flake
 - :simple-nixos: Available as [Flake-parts](https://flake.parts/) module
 - :simple-docker: Available as [Docker](https://www.docker.com/) Image
@@ -31,7 +37,7 @@ The best way to use this project is via [Nix](https://nixos.org).
 2. Run this command inside your documentation project:
 
 ```console
-nix run github:applicative-systems/mkdocs-flake -- serve
+nix run github:applicative-systems/zensical-flake -- serve
 ```
 
 That's it, you can live-edit your documentation.
@@ -52,7 +58,7 @@ TODO: Provide dockerhub image from
 
 ### Diagrams
 
-[Mermaid](https://squidfunk.github.io/mkdocs-material/reference/diagrams/#usage)
+[Mermaid](https://zensical.org/docs/authoring/diagrams/)
 works out of the box, but we also added [PlantUML](<>) support!
 
 Plantuml is a bit more sophisticated than Mermaid and contains a
@@ -182,7 +188,7 @@ Rel_U(systemAlias, extSystemAlias, "Label", "Optional Technology")
 ### Code
 
 The code blocks with annotation support as
-[documented by mkdocs-material](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/)
+[documented by Zensical](https://zensical.org/docs/authoring/code-blocks/)
 work out of the box:
 
 ```py title="bubble_sort.py"

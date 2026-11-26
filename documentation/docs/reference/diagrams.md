@@ -125,7 +125,7 @@ Rel_U(systemAlias, extSystemAlias, "Label", "Optional Technology")
 ## Mermaid
 
 As Mermaid diagrams are supported out of the box, please have a look at the
-[mkdocs-material documentation](https://squidfunk.github.io/mkdocs-material/reference/diagrams/)
+[Zensical documentation](https://zensical.org/docs/authoring/diagrams/)
 for more infos.
 
 ### Examples

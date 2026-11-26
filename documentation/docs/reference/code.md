@@ -1,7 +1,7 @@
-We do not provide more code features than mkdocs-material does out of the box
+We do not provide more code features than Zensical does out of the box
 at this point.
 For more information, please refer to the
-[mkdocs-material code blocks documentation](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/).
+[Zensical code blocks documentation](https://zensical.org/docs/authoring/code-blocks/).
 
 ## Configuration
 

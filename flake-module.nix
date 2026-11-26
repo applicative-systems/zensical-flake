@@ -1,4 +1,4 @@
-mkdocs-flake:
+zensical-flake:
 { self, flake-parts-lib, ... }:
 {
   options.perSystem = flake-parts-lib.mkPerSystemOption (
@@ -9,7 +9,7 @@ mkdocs-flake:
       ];
 
       config = {
-        _module.args.mkdocs-flake = mkdocs-flake;
+        _module.args.zensical-flake = zensical-flake;
         _module.args.flakeSelf = self;
       };
     }

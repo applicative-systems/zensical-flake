@@ -4,7 +4,7 @@
   lib,
   config,
   system,
-  mkdocs-flake,
+  zensical-flake,
   ...
 }:
 
@@ -42,8 +42,8 @@ in
 
     package = lib.mkOption {
       type = lib.types.package;
-      default = mkdocs-flake.withSystem system ({ config, ... }: config.packages.zensical);
-      defaultText = "mkdocs-flake.packages.\${system}.zensical";
+      default = zensical-flake.withSystem system ({ config, ... }: config.packages.zensical);
+      defaultText = "zensical-flake.packages.\${system}.zensical";
       description = "The zensical package to use.";
     };
 
@@ -73,7 +73,7 @@ in
   config = lib.mkIf (cfg.root != null) {
     # zensical writes its output and a .cache folder into the project
     # directory, so we build in a writable copy of the project.
-    packages.documentation = pkgs.runCommand "mkdocs-flake-documentation" { } ''
+    packages.documentation = pkgs.runCommand "zensical-flake-documentation" { } ''
       cp -r --no-preserve=mode ${cfg.root} docs-root
       cd docs-root
       eval "${cfg.preBuildHook}"

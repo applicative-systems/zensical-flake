@@ -1,17 +1,27 @@
 <div align="center">
 
-# mkdocs-flake
+# zensical-flake
 
 Easy [Zensical](https://zensical.org/) integration with Material Design, PlantUML, and more!
 
 **Developed and maintained by [Applicative Systems](https://applicative.systems/)**
 
 <p>
-<a href="https://github.com/applicative-systems/mkdocs-flake/actions/workflows/check.yml"><img src="https://github.com/applicative-systems/mkdocs-flake/actions/workflows/check.yml/badge.svg"/></a>
+<a href="https://github.com/applicative-systems/zensical-flake/actions/workflows/check.yml"><img src="https://github.com/applicative-systems/zensical-flake/actions/workflows/check.yml/badge.svg"/></a>
 <a href="https://matrix.to/#/#applicative.systems:matrix.org"><img src="https://img.shields.io/badge/Support-%23applicative.systems-blue"/></a>
 </p>
 
 </div>
+
+> [!NOTE]
+> **zensical-flake is the successor of
+> [mkdocs-flake](https://github.com/applicative-systems/mkdocs-flake).**
+> MkDocs is not actively developed anymore, so we ported the whole distribution
+> to [Zensical](https://zensical.org/), which is built by the team behind
+> Material for MkDocs.
+> Your existing `mkdocs.yml` keeps working.
+> Coming from mkdocs-flake? Follow the
+> [migration guide](https://applicative.systems/zensical-flake/migration.html).
 
 This project simplifies integrating [Zensical](https://zensical.org/), the successor of
 MkDocs and Material for MkDocs, into your projects.
@@ -34,11 +44,28 @@ Flake-parts module, and Docker image.
 ## Try it
 
 There are multiple simple ways to use this Zensical distribution:
-[integration documentation](https://applicative.systems/mkdocs-flake/integration/).
+[integration documentation](https://applicative.systems/zensical-flake/integration/).
+
+### Nix
+
+Run this command inside your documentation project to serve it with live
+reloading:
+
+```console
+nix run github:applicative-systems/zensical-flake -- serve
+```
 
 ### Docker
 
 A Docker image is also available.
+
+## Migrating from mkdocs-flake
+
+In most cases, switching the flake input from `mkdocs-flake` to
+`zensical-flake` is all you need to do.
+The [migration guide](https://applicative.systems/zensical-flake/migration.html)
+covers renamed options and packages, plugin support, and configuration
+details.
 
 ## Plugins
 
@@ -51,11 +78,11 @@ A Docker image is also available.
 
 ## Documentation
 
-Visit the full documentation site at [https://applicative.systems/mkdocs-flake](https://applicative.systems/mkdocs-flake).
+Visit the full documentation site at [https://applicative.systems/zensical-flake](https://applicative.systems/zensical-flake).
 
 ## Professional Services
 
-We offer commercial support to help you succeed with `mkdocs-flake`:
+We offer commercial support to help you succeed with `zensical-flake`:
 
 - **Custom Development:** Tailored features for your needs
 - **Integration Support:** Help with your deployment workflows
@@ -70,8 +97,8 @@ Contact us:
 ## Community
 
 - Join our [Matrix channel](https://matrix.to/#/#applicative.systems:matrix.org)
-- Report issues on [GitHub](https://github.com/applicative-systems/mkdocs-flake/issues)
-- Contribute via [Pull Requests](https://github.com/applicative-systems/mkdocs-flake/pulls)
+- Report issues on [GitHub](https://github.com/applicative-systems/zensical-flake/issues)
+- Contribute via [Pull Requests](https://github.com/applicative-systems/zensical-flake/pulls)
 
 ## License
 

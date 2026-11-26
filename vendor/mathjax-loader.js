@@ -1,6 +1,6 @@
 // Loads the vendored MathJax on demand, i.e. only on pages that contain math
 // rendered by `pymdownx.arithmatex` (with `generic: true`), and re-typesets
-// after instant navigation. Added to every page by mkdocs-flake.
+// after instant navigation. Added to every page by zensical-flake.
 (function () {
   var base = new URL(".", document.currentScript.src).href;
   var loading = null;
